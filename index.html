@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Santa Delivery</title>
+  <meta name="description" content="Zap the toys Santa asks for off the conveyor belt and into his sack.">
+  <meta name="theme-color" content="#1f2f5c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Santa">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <main id="app">
+    <div id="hud" hidden>
+      <div class="where"><div id="level"></div><div id="orders"></div></div>
+      <div id="clock"><span id="seconds"></span><div class="track"><div id="bar"></div></div></div>
+      <button id="pause" aria-label="Pause">❚❚</button>
+    </div>
+    <div id="stage">
+      <canvas id="scene" aria-label="Toys on a conveyor belt"></canvas>
+      <div id="bubble" aria-live="polite" hidden>
+        <img id="want-picture" alt="">
+        <div id="want-clue"></div>
+        <div id="want-name"></div>
+        <div id="want-count"></div>
+      </div>
+      <button id="test-skip" hidden></button>
+      <div id="overlay"><div id="card">Loading the toys...</div></div>
+    </div>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

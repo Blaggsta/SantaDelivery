@@ -1,0 +1,60 @@
+// The game's wording in English. The toys' English names and clues are in toys.js.
+// Every language file has the same entries: the tests check none is missing.
+export default {
+  title: "Santa Delivery",
+  intro: "You're the Elf with the teleport gun. Zap the toys Santa asks for into his sack before time runs out!",
+  loading: "Loading the toys...",
+  scene: "Toys on a conveyor belt",
+  language: "Language",
+  play: "Play",
+  playLevel: (n) => `Play level ${n}`,
+  chooseLevel: "Choose a level",
+  back: "Back",
+  home: "Home",
+  soundOn: "Sound: on",
+  soundOff: "Sound: off",
+  reset: "Reset progress",
+  resetTitle: "Start again from level 1?",
+  resetText: (n) => `You've reached level ${n}. This removes your levels and stars for good.`,
+  resetNo: "Keep my progress",
+  resetYes: "Yes, reset",
+  stars: (n) => `${n} of 3 stars`,
+  level: (n) => `Level ${n}`,
+  order: (n, of) => `Order ${n} of ${of}`,
+  levelSummary: (orders, toys, seconds) => `${orders} orders, ${toys} toys, ${seconds} seconds`,
+  santaSays: "Santa says",
+  youZap: "You zap",
+  start: "Start",
+  ready: "Ready?",
+  pause: "Pause",
+  paused: "Paused",
+  carryOn: "Carry on",
+  restart: "Start level again",
+  won: (n) => `Level ${n} delivered!`,
+  wonText: (toys, seconds) => `All ${toys} toys are in the sack, with ${seconds} seconds to spare.`,
+  nextLevel: "Next level",
+  playAgain: "Play again",
+  lost: "Out of time!",
+  lostText: (sent, toys) => `You sent ${sent} of ${toys} toys. Santa was waiting for:`,
+  tryAgain: "Try again",
+
+  // Shown before the first level that asks in a new way.
+  rules: {
+    picture: {
+      title: "How to play",
+      text: (seconds) => `Santa shows you the toy he wants. Tap it on the belt to teleport it into his sack. A wrong toy costs ${seconds} seconds!`,
+    },
+    name: {
+      title: "New: names only!",
+      text: () => "Santa has stopped showing pictures. Read the toy's name, then find it on the belt.",
+    },
+    easy: {
+      title: "New: Santa's clues!",
+      text: () => "Santa describes the toy instead of naming it. Work out what he means. If you're stuck, the name appears after a few seconds.",
+    },
+    hard: {
+      title: "New: trickier clues!",
+      text: () => "Now the clues are about a toy's history, such as when it was made or who invented it. The name still appears after a few seconds.",
+    },
+  },
+};

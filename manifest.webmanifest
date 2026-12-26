@@ -1,0 +1,15 @@
+{
+  "name": "Santa Delivery",
+  "short_name": "Santa",
+  "description": "Zap the toys Santa asks for off the conveyor belt and into his sack.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1f2f5c",
+  "theme_color": "#1f2f5c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
